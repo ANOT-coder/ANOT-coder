@@ -57,22 +57,6 @@ Each project emphasizes **practical decision support**, system design, and real-
 
 ---
 
-## GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ANOT-coder&theme=dark&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=ANOT-coder&theme=dark&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ANOT-coder&layout=compact&theme=dark&hide_border=true"/>
-</p>
-
----
-
 ## Connect With Me
 
 <p align="center">
