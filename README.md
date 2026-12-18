@@ -30,7 +30,7 @@ I have hands-on experience in:
 |-------------|--------|-----------------|-------------|
 | SignTales | Applied Machine Learning |  ML, NLP, Backend ( FastAPI ) |  A  Web Based System providing ASL Based animation for the stories to hearing impaired children |
 | Digital Financial Advisor | Applied Machine Learning | Rule-based logic, ML, Backend ( Django) |  A Full Stack Web Application System providing financial insights and recommendations |
-| Emotional Intelligence Prediction System | Computer Vision / Deep Learning | CNN, TensorFlow | Emotion classification from visual inputs using Convolutional Neural Network (CNN) |
+| ExpenseTracker | Web Application | Django, Postgresql | A web based application providing convenient way to track all you savings and expenses. |
 
 
 Each project emphasizes **practical decision support**, system design, and real-world usability.
